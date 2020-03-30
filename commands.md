@@ -1,7 +1,7 @@
 # Below, each command that currently exists in the plugin is identified one by one:
 ***
 
-## If the command has the tag such as [Admin], [User], or [Both] indicate the intention of the command (Who should have access to the command).
+`If the command has the tag such as [Admin], [User], or [Both] indicated, the intention of the command (Who should have access to the command).`
 
 # [Both] Commands
 **/hyperdrive help <page>**  
