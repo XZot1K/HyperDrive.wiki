@@ -46,7 +46,7 @@
 | hyperdrive.use.createsigns | This permission node is used to allow any player with the node to create HyperDrive signs. |
 | hyperdrive.admin.crossserver | This permission node is used to allow any player with the node to attempt and teleport a player to the defined server at the defined location. |
 | hyperdrive.updateid | This permission node is used to allow any sender with the node to update warps with the initially defined IP to a new IP. |
-| hyperdrive.backbypass | This permission node is used to bypass the back teleportation cooldown. |
+| hyperdrive.backcdbypass | This permission node is used to bypass the back teleportation cooldown. |
 | hyperdrive.spawncdbypass | This permission node is used to bypass the spawn teleportation cooldown. |
 | hyperdrive.tpacdbypass | This permission node is used to bypass the teleportation ask cooldowns. |
 | hyperdrive.tpdelaybypass | This permission node is used to bypass the warp teleportation delay entirely. |
