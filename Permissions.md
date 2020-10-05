@@ -50,6 +50,8 @@
 | hyperdrive.spawncdbypass | This permission node is used to bypass the spawn teleportation cooldown. |
 | hyperdrive.tpacdbypass | This permission node is used to bypass the teleportation ask cooldowns. |
 | hyperdrive.tpdelaybypass | This permission node is used to bypass the warp teleportation delay entirely. |
+| hyperdrive.spawndelaybypass | This permission node is used to bypass the spawn teleportation delay entirely. |
+| hyperdrive.backdelaybypass | This permission node is used to bypass the back teleportation delay entirely. |
 | hyperdrive.likebypass | This permission node is used to bypass the cooldown on liking and disliking a warp. |
 | hyperdrive.admin.spawn | This permission node allows any player to use the /spawn with extra (admin) args in the command. |
 | hyperdrive.admin.tab | This permission allows the player to tab through all existing warps. |
