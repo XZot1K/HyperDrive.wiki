@@ -18,6 +18,7 @@
 | hyperdrive.like | This permission node is used to allow any player with the node to like or dislike a warp. |
 | hyperdrive.spawn | This permission node allows any player to use the /spawn command. |
 | hyperdrive.use.list | This permission allows the user to see any player list attached to any warp they have access to. |
+| hyperdrive.warplimit.[amount] | This permission provides a specific set limit of warps a player may own. |
 
 ## Admin Permissions
 | Permission  | Description |
@@ -59,3 +60,4 @@
 | hyperdrive.admin.signs | This permission node is used to allow any player with the node to create HyperDrive signs. |
 | hyperdrive.admin.visits | This permission node is used to allow any player with the node to modify the traffic of a warp. |
 | hyperdrive.clear | This permission node is used to allow the sender to clear all warps from a defined world. |
+| hyperdrive.warplimit.* | This permission allows an infinite number of warps to be owned by the player. |
