@@ -7,6 +7,7 @@
 | hyperdrive.use.delete | This permission allows any player with the node to delete a warp. |
 | hyperdrive.groups.use | This permission node is used to allow any player with the node to teleport their group to any warps the leader has permission for. |
 | hyperdrive.rtp | This permission node is used to allow any player with the node to use the rtp command. |
+| hyperdrive.rtp.world | This permission node is used to allow the sender to RTP to a specified world. |
 | hyperdrive.use.edit | This permission node is used to allow any player with the node to use the edit command. |
 | hyperdrive.use.accept | This permission node is used to allow any player with the node to use the accept command. |
 | hyperdrive.use.deny | This permission node is used to allow any player with the node to use the deny command. |
