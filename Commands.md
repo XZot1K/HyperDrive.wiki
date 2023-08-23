@@ -20,7 +20,7 @@
 | /back | Attempts to teleport to the last teleport location. |
 | /tpahere [player] | Sends a request for the player to teleport to you. |
 | /rtp | Begins the random teleportation process. |
-| /rtp <world> | Begins the random teleportation process. <Requires the "hyperdrive.rtp.world" permission> |
+| /rtp [world] | Begins the random teleportation process. [Requires the "hyperdrive.rtp.world" permission] |
 | /spawn | teleports to the normal spawn, if it exists. |
 
 ## Admin Commands
