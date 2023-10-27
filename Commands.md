@@ -46,3 +46,4 @@
 | /warps visits remove [warp] [amount] | Removes the defined amount from the warp's total visit count. |
 | /warps visits set [warp] [amount] | Sets the defined amount as the warp's total visit count. |
 | /warps clear [world] | Deletes all warps from the defined world. |
+| /warps resetlikes [warp] | Resets all likes/dislikes of a warp (all warps, if [warp] is undefined). |
