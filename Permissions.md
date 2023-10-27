@@ -65,3 +65,4 @@
 | hyperdrive.clear | This permission node is used to allow the sender to clear all warps from a defined world. |
 | hyperdrive.warplimit.* | This permission allows an infinite number of warps to be owned by the player. |
 | hyperdrive.warps.* | This permission grants access to all warps (including admin). |
+| hyperdrive.admin.resetlikes | This permission node allows any player to use the /warps resetlikes [warp] command. |
